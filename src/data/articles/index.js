@@ -1,20 +1,32 @@
 import { detectiveArticles } from './detective.js';
+import { detectiveExtraArticles } from './detective-extra.js';
 import { labArticles } from './lab.js';
+import { labExtraArticles } from './lab-extra.js';
 import { lifeArticles } from './life.js';
+import { lifeExtraArticles } from './life-extra.js';
 import { storyArticles } from './stories.js';
+import { storyExtraArticles } from './stories-extra.js';
 import { thinkingArticles } from './thinking.js';
+import { thinkingExtraArticles } from './thinking-extra.js';
 import { puzzleArticles } from './puzzle.js';
+import { puzzleExtraArticles } from './puzzle-extra.js';
 import { topics } from '../topics.js';
 
 export const topicOrder = topics.map((topic) => topic.slug);
 
 export const articles = [
   ...detectiveArticles,
+  ...detectiveExtraArticles,
   ...labArticles,
+  ...labExtraArticles,
   ...lifeArticles,
+  ...lifeExtraArticles,
   ...storyArticles,
+  ...storyExtraArticles,
   ...thinkingArticles,
+  ...thinkingExtraArticles,
   ...puzzleArticles,
+  ...puzzleExtraArticles,
 ];
 
 const bySlug = new Map(articles.map((article) => [article.slug, article]));

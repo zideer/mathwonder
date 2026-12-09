@@ -1,5 +1,5 @@
 /**
- * 数学挑战岛 · 4 篇深读文章
+ * 数学挑战岛 · 7 篇深读文章
  */
 export const puzzleArticles = [
   {

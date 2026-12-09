@@ -321,7 +321,7 @@ export function labsPage() {
     <div class="container">
       ${sectionHead({ eyebrow: '实验之后', title: '把“看见”变成“想明白”', description: '实验能帮你发现规律，但真正理解还需要读一读、算一算、说一说。' })}
       <div class="lab-cta-row">
-        <a class="lab-cta" href="${url('topics/lab/')}"><span>读完实验室专题</span><strong>5 篇深读 ${icons.arrow}</strong></a>
+        <a class="lab-cta" href="${url('topics/lab/')}"><span>读完实验室专题</span><strong>8 篇深读 ${icons.arrow}</strong></a>
         <a class="lab-cta" href="${url('games/')}"><span>换一种玩法</span><strong>5 个数学小游戏 ${icons.arrow}</strong></a>
         <a class="lab-cta" href="${url('challenge/')}"><span>再挑战一下</span><strong>今日挑战 ${icons.arrow}</strong></a>
       </div>

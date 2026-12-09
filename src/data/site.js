@@ -42,7 +42,7 @@ export const home = {
     notes: ['无需注册', '没有广告', '不收集个人信息'],
   },
   stats: [
-    { value: '26', label: '篇原创深读' },
+    { value: '45', label: '篇原创深读' },
     { value: '6', label: '大探索主题' },
     { value: '5', label: '个数学小游戏' },
     { value: '4', label: '个可视化实验' },

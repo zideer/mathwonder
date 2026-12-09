@@ -281,7 +281,7 @@ export function ctaBand() {
       <div>
         <p class="eyebrow eyebrow--light"><span class="eyebrow__spark">${icons.spark}</span>准备好出发了吗</p>
         <h2>下一座小岛，等你来发现</h2>
-        <p>26 篇原创深读、12 道每日挑战、4 个实验和 5 个小游戏，全部免费，不收集任何个人信息。</p>
+        <p>45 篇原创深读、12 道每日挑战、4 个实验和 5 个小游戏，全部免费，不收集任何个人信息。</p>
       </div>
       <div class="cta-band__actions">
         <a class="btn btn--cream" href="${url('explore/')}">开始探索 ${icons.arrow}</a>

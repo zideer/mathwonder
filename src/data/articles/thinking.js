@@ -1,5 +1,5 @@
 /**
- * 思维训练营 · 4 篇深读文章
+ * 思维训练营 · 8 篇深读文章
  */
 export const thinkingArticles = [
   {

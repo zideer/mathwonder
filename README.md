@@ -21,7 +21,7 @@
 
 ## 中文简介
 
-数学奇想岛不刷题、不背公式。它用故事、生活场景、互动实验和逻辑谜题，带孩子从一个小小的问题出发，发现数字的秘密、图形的魔法和逻辑的力量。网站包含 6 大探索专题、26 篇原创深度文章、每日挑战、5 个小游戏和 4 个可视化数学实验，全部为纯静态页面，无需注册、无广告、不收集任何个人信息。
+数学奇想岛不刷题、不背公式。它用故事、生活场景、互动实验和逻辑谜题，带孩子从一个小小的问题出发，发现数字的秘密、图形的魔法和逻辑的力量。网站包含 6 大探索专题、45 篇原创深度文章、每日挑战、5 个小游戏和 4 个可视化数学实验，全部为纯静态页面，无需注册、无广告、不收集任何个人信息。
 
 ## Overview
 
@@ -56,7 +56,7 @@ All screenshots below are captured from the real production build with Playwrigh
 ## Features
 
 ### Content
-- **26 original deep-dive articles** across six topics — each one includes an introduction, grade range, reading time, learning goals, a real-life scenario, step-by-step explanation, worked examples, a thinking task, and a verified answer with reasoning.
+- **45 original deep-dive articles** across six topics — each one includes an introduction, grade range, reading time, learning goals, a real-life scenario, step-by-step explanation, worked examples, a thinking task, and a verified answer with reasoning.
 - **Six topic hubs**: Math Detective Agency, Math Lab, Everyday Math, Story House, Thinking Camp, and Challenge Island.
 - Six topic landing pages with their own hero art, reading paths and curated article lists.
 - Careful math and history: every answer was checked by hand; historical claims (π, zero, Fibonacci, Gauss) stick to established facts.
@@ -70,12 +70,12 @@ All screenshots below are captured from the real production build with Playwrigh
 - **Favorites and reading progress** stored locally, plus a "continue reading" shelf and reading-progress bar.
 
 ### Engineering
-- Static multi-page build (39 HTML files: 38 indexable routes plus a custom `404.html`) — article URLs work on refresh without SPA fallbacks.
+- Static multi-page build (58 HTML files: 57 indexable routes plus a custom `404.html`) — article URLs work on refresh without SPA fallbacks.
 - Original editorial design system: custom properties, hand-built components, no UI framework, no animation library.
 - Responsive from 320 px phones to wide desktops; mobile navigation is a real, focus-managed menu.
 - SEO: per-page titles, descriptions, canonical URLs, Open Graph metadata, `sitemap.xml`, `robots.txt`, and structured semantic HTML.
 - Accessibility: skip links, alt text on every image, `aria-*` on all stateful controls, visible focus styles, keyboard support for tabs, dialogs and games.
-- Playwright smoke suite: **176 checks** covering 15 routes, metadata, image integrity, overflow, console errors, every lab and game, search, filters, favorites, progress, the daily challenge, mobile layout, and the custom 404 page.
+- Playwright smoke suite: **221 checks** covering 20 routes, metadata, image integrity, overflow, console errors, every lab and game, search, filters, favorites, progress, the daily challenge, mobile layout, and the custom 404 page.
 
 ## Tech stack
 
@@ -94,10 +94,10 @@ All screenshots below are captured from the real production build with Playwrigh
 ```text
 mathwonder/
 ├── .github/workflows/deploy.yml   # Build + deploy to GitHub Pages
-├── assets/art/                    # 37 original SVG illustration sources
+├── assets/art/                    # 56 original SVG illustration sources
 ├── docs/screenshots/              # Real screenshots used in this README
 ├── public/
-│   ├── assets/images/             # 75 optimized WebP illustrations
+│   ├── assets/images/             # 113 optimized WebP illustrations
 │   ├── assets/data/               # Generated search index (git-ignored)
 │   ├── favicon.svg
 │   ├── apple-touch-icon.png
@@ -129,19 +129,19 @@ mathwonder/
 
 | Topic | Route | Articles | Focus |
 | --- | --- | ---: | --- |
-| 数学侦探社 | `/topics/detective/` | 4 | number/shape patterns, truth-telling, balance weighing |
-| 奇妙数学实验室 | `/topics/lab/` | 5 | fractions, area & perimeter, sequences, probability, symmetry |
-| 生活中的数学 | `/topics/life/` | 4 | supermarkets, calendars, kitchens, pocket money |
-| 数学故事馆 | `/topics/stories/` | 5 | zero, π, Fibonacci, the golden ratio, Arabic numerals |
-| 思维训练营 | `/topics/thinking/` | 4 | observation, induction, reverse thinking, spatial reasoning |
-| 数学挑战岛 | `/topics/puzzle/` | 4 | matchsticks, number riddles, logic grids, brain teasers |
+| 数学侦探社 | `/topics/detective/` | 6 | number/shape patterns, truth-telling, balance weighing, river crossing, outfit combinations |
+| 奇妙数学实验室 | `/topics/lab/` | 8 | fractions, area & perimeter, sequences, probability, symmetry, place value, triangles, infinity |
+| 生活中的数学 | `/topics/life/` | 8 | supermarkets, calendars, kitchens, pocket money, sports, maps, architecture, fair games |
+| 数学故事馆 | `/topics/stories/` | 8 | zero, π, Fibonacci, the golden ratio, Arabic numerals, Zu Chongzhi, Gauss, ancient civilisations |
+| 思维训练营 | `/topics/thinking/` | 8 | observation, induction, reverse thinking, spatial reasoning, deduction, classification, models, multiple approaches |
+| 数学挑战岛 | `/topics/puzzle/` | 7 | matchsticks, number riddles, logic grids, brain teasers, shape reasoning, scheduling, magic squares |
 
 Every article file exports structured data (`slug`, `title`, `intro`, `grade`, `minutes`, `goals`, `sections`, `quiz`, …). `scripts/generate.mjs` renders that data through shared templates into static HTML, so adding an article means adding one data file — no manual page wiring.
 
 ## Image assets
 
-- 37 original SVG scenes live in `assets/art/`; every full illustration and thumbnail is rendered from those sources, so the style stays consistent.
-- 75 WebP files in `public/assets/images/` (≈ 750 KB total): 960×720 article/topic art, 480×360 thumbnails, a large hero and a 1200×630 Open Graph image.
+- 56 original SVG scenes live in `assets/art/`; every full illustration and thumbnail is rendered from those sources, so the style stays consistent.
+- 113 WebP files in `public/assets/images/` (≈ 1.1 MB total): 960×720 article/topic art, 480×360 thumbnails, a large hero and a 1200×630 Open Graph image.
 - Files use descriptive names such as `hero-math-island.webp`, `topic-detective.webp`, `article-fraction-magic.webp`, `lab-probability.webp`.
 - Pages use responsive `srcset`/`sizes`, explicit `width`/`height` to avoid layout shift, `loading="lazy"` below the fold, and meaningful `alt` text.
 - There are **no remote image URLs** in HTML, CSS or JS.
@@ -171,7 +171,7 @@ npm run preview
 With the preview server running in another terminal:
 
 ```bash
-npm run qa           # Playwright smoke suite → 176 checks
+npm run qa           # Playwright smoke suite → 221 checks
 npm run screenshots  # Refresh docs/screenshots/*.webp
 npm run art          # Re-render WebP assets from assets/art/*.svg
 ```

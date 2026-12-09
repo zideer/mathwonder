@@ -37,7 +37,7 @@ function hero() {
           ${heroImage()}
           <figcaption class="sr-only">MathWonder 原创插画：云海中的数学奇想岛</figcaption>
         </figure>
-        <span class="hero__stamp">原创插画<span>26 篇深读</span></span>
+        <span class="hero__stamp">原创插画<span>45 篇深读</span></span>
         <div class="hero__badge" aria-hidden="true">
           <span class="hero__badge-symbol">π</span>
           <span class="hero__badge-text"><strong>3.14159…</strong><small>圆周率还没有尽头</small></span>

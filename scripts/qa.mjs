@@ -130,6 +130,11 @@ async function main() {
     'articles/weighing/',
     'articles/zero-story/',
     'articles/number-riddle/',
+    'articles/river-crossing/',
+    'articles/infinity-hotel/',
+    'articles/zu-chongzhi/',
+    'articles/chicken-rabbit/',
+    'articles/magic-square/',
   ];
   for (const path of pages) {
     await inspectPage(page, path);
@@ -173,12 +178,12 @@ async function main() {
   await page.goto(`${BASE}explore/`, { waitUntil: 'networkidle' });
   await settle(page);
   check(
-    'explore starts with 26 cards',
-    (await page.locator('#explore-grid [data-article-card]:visible').count()) === 26,
+    'explore starts with 45 cards',
+    (await page.locator('#explore-grid [data-article-card]:visible').count()) === 45,
   );
   await page.locator('[data-filter-topic="detective"]').click();
   const detectiveCards = await page.locator('#explore-grid [data-article-card]:visible').count();
-  check('explore topic filter', detectiveCards === 4, `${detectiveCards} cards`);
+  check('explore topic filter', detectiveCards === 6, `${detectiveCards} cards`);
   await page.locator('[data-filter-grade]').selectOption('6');
   await page.waitForTimeout(250);
   const gradeCards = await page.locator('#explore-grid [data-article-card]:visible').count();
@@ -186,8 +191,8 @@ async function main() {
   await page.locator('[data-filter-reset]').first().click();
   await page.waitForTimeout(250);
   check(
-    'explore reset restores 26',
-    (await page.locator('#explore-grid [data-article-card]:visible').count()) === 26,
+    'explore reset restores 45',
+    (await page.locator('#explore-grid [data-article-card]:visible').count()) === 45,
   );
 
   await page.locator('#explore-grid [data-article-card] [data-fav]').first().click();

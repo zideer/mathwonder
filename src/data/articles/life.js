@@ -1,5 +1,5 @@
 /**
- * 生活中的数学 · 4 篇深读文章
+ * 生活中的数学 · 8 篇深读文章
  */
 export const lifeArticles = [
   {
