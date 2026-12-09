@@ -1,0 +1,22 @@
+node_modules/
+dist/
+.DS_Store
+*.local
+
+# Generated static pages (created by `npm run generate`, rebuilt in CI)
+/index.html
+/404.html
+/404/
+/about/
+/articles/
+/challenge/
+/explore/
+/games/
+/labs/
+/topics/
+/public/sitemap.xml
+/public/assets/data/
+
+# Local QA artifacts
+/tmp/
+/test-results/

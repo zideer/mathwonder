@@ -1,0 +1,21 @@
+{
+  "name": "mathwonder",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "MathWonder · 数学奇想岛 — 为中国小学生打造的数学思维探索网站",
+  "scripts": {
+    "generate": "node scripts/generate.mjs",
+    "dev": "npm run generate && vite",
+    "build": "npm run generate && vite build",
+    "preview": "vite preview",
+    "qa": "node scripts/qa.mjs",
+    "art": "node scripts/render-art.mjs",
+    "screenshots": "node scripts/screenshots.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.1",
+    "sharp": "^0.33.5",
+    "vite": "^6.0.7"
+  }
+}

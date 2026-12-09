@@ -1,0 +1,24 @@
+{
+  "name": "MathWonder 数学奇想岛",
+  "short_name": "数学奇想岛",
+  "description": "数学奇想岛是专为中国 1-6 年级小学生打造的数学思维探索网站：用故事、生活场景、互动实验和逻辑谜题，让孩子真正理解数学，而不是死记公式。",
+  "lang": "zh-CN",
+  "start_url": "/mathwonder/",
+  "scope": "/mathwonder/",
+  "display": "standalone",
+  "background_color": "#FFFBF2",
+  "theme_color": "#FFFBF2",
+  "icons": [
+    {
+      "src": "/mathwonder/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/mathwonder/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

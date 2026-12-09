@@ -1,0 +1,8 @@
+/* MathWonder · 数学奇想岛 — style entry
+   Loaded once per page through /src/styles/main.css (see scripts/templates/common.mjs). */
+@import './base.css';
+@import './layout.css';
+@import './home.css';
+@import './pages.css';
+@import './labs.css';
+@import './games.css';
